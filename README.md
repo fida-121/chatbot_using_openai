@@ -49,7 +49,7 @@ fbi-pharmabot/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/fbi-pharmabot.git
+git clone https://github.com/fida-121/chatbot_using_openai.git
 cd fbi-pharmabot
 ```
 
